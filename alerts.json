@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-01T10:13:25+00:00",
+ "checked": "2026-12-02T08:00:43+00:00",
  "alerts": [
   {
    "route": "1",
@@ -72,6 +72,15 @@
    "updated": "2026-11-27T11:58:06.107Z",
    "start": "2026-11-27T11:58:06.107Z",
    "end": "2026-12-03T23:59:00Z"
+  },
+  {
+   "route": "1",
+   "text": "Line 1 Yonge-University: There is no subway service between Bloor-Yonge and Osgoode stations due to planned track work. Shuttle buses are running.",
+   "type": "Planned",
+   "severity": "Critical",
+   "updated": "2026-12-01T23:59:04.403Z",
+   "start": "2026-12-01T23:59:00Z",
+   "end": "2026-12-02T03:30:00Z"
   }
  ]
 }

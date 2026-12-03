@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02T08:00:43+00:00",
+ "checked": "2026-12-03T10:08:02+00:00",
  "alerts": [
   {
    "route": "1",
@@ -24,7 +24,7 @@
    "text": "Line 1 Yonge-University: Subway trains will move slower than usual northbound from Union to King stations while we work on track issues Thank you for your patience.",
    "type": "Planned",
    "severity": "Minor",
-   "updated": "2026-11-10T10:07:24.69Z",
+   "updated": "2026-12-02T10:12:09.82Z",
    "start": "2026-08-10T11:07:38Z",
    "end": "0001-01-01T00:00:00Z"
   },
@@ -33,7 +33,7 @@
    "text": "Line 1 Yonge-University: Subway trains will move slower than usual northbound from Davisville to Eglinton stations while we work on track issues Thank you for your patience.",
    "type": "Planned",
    "severity": "Minor",
-   "updated": "2026-11-18T09:47:34.657Z",
+   "updated": "2026-12-02T10:11:53.407Z",
    "start": "2026-08-20T10:23:02Z",
    "end": "0001-01-01T00:00:00Z"
   },
@@ -51,8 +51,8 @@
    "text": "Line 1 Yonge-University: Subway trains will move slower than usual northbound from St Clair West to Cedarvale stations while we work on track issues Thank you for your patience.",
    "type": "Planned",
    "severity": "Minor",
-   "updated": "2026-11-25T09:52:56.483Z",
-   "start": "2026-11-25T09:52:56.483Z",
+   "updated": "2026-12-02T10:12:53.933Z",
+   "start": "2026-11-25T09:52:56Z",
    "end": "0001-01-01T00:00:00Z"
   },
   {
@@ -75,12 +75,12 @@
   },
   {
    "route": "1",
-   "text": "Line 1 Yonge-University: There is no subway service between Bloor-Yonge and Osgoode stations due to planned track work. Shuttle buses are running.",
+   "text": "Line 1 Yonge-University: Subway trains will move slower than usual northbound from Cedarvale to Glencairn stations while we work on track issues Thank you for your patience.",
    "type": "Planned",
-   "severity": "Critical",
-   "updated": "2026-12-01T23:59:04.403Z",
-   "start": "2026-12-01T23:59:00Z",
-   "end": "2026-12-02T03:30:00Z"
+   "severity": "Minor",
+   "updated": "2026-12-02T10:13:26.143Z",
+   "start": "2026-12-02T10:13:26.143Z",
+   "end": "0001-01-01T00:00:00Z"
   }
  ]
 }

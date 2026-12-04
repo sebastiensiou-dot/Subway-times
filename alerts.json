@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T10:08:02+00:00",
+ "checked": "2026-12-04T07:07:56+00:00",
  "alerts": [
   {
    "route": "1",
@@ -66,21 +66,21 @@
   },
   {
    "route": "1",
-   "text": "Line 1 Yonge-University: There will be no subway service between Bloor-Yonge and Osgoode stations, starting 11:59 p.m., nightly Monday, November 30 to Thursday, December 3, due to planned track work. Shuttle buses will operate.",
-   "type": "Planned",
-   "severity": "Critical",
-   "updated": "2026-11-27T11:58:06.107Z",
-   "start": "2026-11-27T11:58:06.107Z",
-   "end": "2026-12-03T23:59:00Z"
-  },
-  {
-   "route": "1",
    "text": "Line 1 Yonge-University: Subway trains will move slower than usual northbound from Cedarvale to Glencairn stations while we work on track issues Thank you for your patience.",
    "type": "Planned",
    "severity": "Minor",
    "updated": "2026-12-02T10:13:26.143Z",
    "start": "2026-12-02T10:13:26.143Z",
    "end": "0001-01-01T00:00:00Z"
+  },
+  {
+   "route": "1",
+   "text": "Line 1 Yonge-University: There is no subway service between Bloor-Yonge and Osgoode stations due to planned track work. Shuttle buses are running.",
+   "type": "Planned",
+   "severity": "Critical",
+   "updated": "2026-12-03T23:59:03.19Z",
+   "start": "2026-12-03T23:59:00Z",
+   "end": "2026-12-04T03:30:00Z"
   }
  ]
 }

@@ -1,12 +1,12 @@
 {
- "checked": "2026-12-04T07:07:56+00:00",
+ "checked": "2026-12-04T15:52:08+00:00",
  "alerts": [
   {
    "route": "1",
    "text": "Line 1 Yonge-University: Subway trains will move slower than usual northbound from Wilson to Sheppard West stations while we work on track issues Thank you for your patience.",
    "type": "Planned",
    "severity": "Minor",
-   "updated": "2026-11-25T09:52:07.997Z",
+   "updated": "2026-12-04T10:07:19.45Z",
    "start": "2026-07-20T12:57:46Z",
    "end": "0001-01-01T00:00:00Z"
   },
@@ -57,30 +57,12 @@
   },
   {
    "route": "1",
-   "text": "Line 1 Yonge-University: Subway trains will move slower than usual southbound from Sheppard West to Wilson stations while we work on track issues Thank you for your patience.",
-   "type": "Planned",
-   "severity": "Minor",
-   "updated": "2026-11-26T10:10:06.39Z",
-   "start": "2026-11-25T09:53:52Z",
-   "end": "0001-01-01T00:00:00Z"
-  },
-  {
-   "route": "1",
    "text": "Line 1 Yonge-University: Subway trains will move slower than usual northbound from Cedarvale to Glencairn stations while we work on track issues Thank you for your patience.",
    "type": "Planned",
    "severity": "Minor",
-   "updated": "2026-12-02T10:13:26.143Z",
-   "start": "2026-12-02T10:13:26.143Z",
+   "updated": "2026-12-04T10:07:06.807Z",
+   "start": "2026-12-02T10:13:26Z",
    "end": "0001-01-01T00:00:00Z"
-  },
-  {
-   "route": "1",
-   "text": "Line 1 Yonge-University: There is no subway service between Bloor-Yonge and Osgoode stations due to planned track work. Shuttle buses are running.",
-   "type": "Planned",
-   "severity": "Critical",
-   "updated": "2026-12-03T23:59:03.19Z",
-   "start": "2026-12-03T23:59:00Z",
-   "end": "2026-12-04T03:30:00Z"
   }
  ]
 }

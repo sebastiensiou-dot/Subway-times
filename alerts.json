@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T22:54:58+00:00",
+ "checked": "2026-12-05T03:59:29+00:00",
  "alerts": [
   {
    "route": "1",
@@ -63,6 +63,24 @@
    "updated": "2026-12-04T10:07:06.807Z",
    "start": "2026-12-02T10:13:26Z",
    "end": "0001-01-01T00:00:00Z"
+  },
+  {
+   "route": "1",
+   "text": "Line 1 Yonge-University: Starting Friday, December 4 at 11:59 p.m., there will be no subway service between College and Osgoode stations this weekend due to planned track work. Shuttle buses will operate.",
+   "type": "Planned",
+   "severity": "Critical",
+   "updated": "2026-12-04T18:40:10.567Z",
+   "start": "2026-12-04T18:40:10.567Z",
+   "end": "2026-12-04T23:59:00Z"
+  },
+  {
+   "route": "5",
+   "text": "Line 5 Eglinton: There will be no service between Mount Dennis and Kennedy stations starting at 10 p.m. on Saturday, December 5 due to a planned signalling software upgrade undertaken by Metrolinx. Shuttle buses will operate.",
+   "type": "Planned",
+   "severity": "Critical",
+   "updated": "2026-12-04T18:55:05.307Z",
+   "start": "2026-12-04T18:55:05.307Z",
+   "end": "2026-12-05T22:00:00Z"
   }
  ]
 }

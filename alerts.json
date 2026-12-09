@@ -1,15 +1,6 @@
 {
- "checked": "2026-12-09T04:27:41+00:00",
+ "checked": "2026-12-09T18:14:33+00:00",
  "alerts": [
-  {
-   "route": "1",
-   "text": "Line 1 Yonge-University: Subway trains will move slower than usual northbound from Wilson to Sheppard West stations while we work on track issues Thank you for your patience.",
-   "type": "Planned",
-   "severity": "Minor",
-   "updated": "2026-12-04T10:07:19.45Z",
-   "start": "2026-07-20T12:57:46Z",
-   "end": "0001-01-01T00:00:00Z"
-  },
   {
    "route": "1",
    "text": "Line 1 Yonge-University: Subway trains will move slower than usual southbound from St Clair West to Dupont stations while we work on track issues Thank you for your patience.",
@@ -98,6 +89,24 @@
    "severity": "Minor",
    "updated": "2026-12-08T09:47:09.497Z",
    "start": "2026-12-08T09:47:09.497Z",
+   "end": "0001-01-01T00:00:00Z"
+  },
+  {
+   "route": "1",
+   "text": "Line 1 Yonge-University: Subway trains will move slower than usual southbound from Sheppard West to Wilson stations while we work on track issues Thank you for your patience.",
+   "type": "Planned",
+   "severity": "Minor",
+   "updated": "2026-12-09T10:21:20.337Z",
+   "start": "2026-12-09T10:21:20.337Z",
+   "end": "0001-01-01T00:00:00Z"
+  },
+  {
+   "route": "1",
+   "text": "Line 1 Yonge-University: Subway trains will move slower than usual northbound from St Andrew to Osgoode stations while we work on track issues Thank you for your patience.",
+   "type": "Planned",
+   "severity": "Minor",
+   "updated": "2026-12-09T10:21:57.327Z",
+   "start": "2026-12-09T10:21:57.327Z",
    "end": "0001-01-01T00:00:00Z"
   }
  ]

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12T07:56:58+00:00",
+ "checked": "2026-12-12T23:39:58+00:00",
  "alerts": [
   {
    "route": "1",
@@ -117,15 +117,6 @@
    "updated": "2026-12-11T10:08:44.053Z",
    "start": "2026-12-11T10:08:44.053Z",
    "end": "0001-01-01T00:00:00Z"
-  },
-  {
-   "route": "1",
-   "text": "Line 1 Yonge-University: There is no subway service between College and Osgoode stations due to planned track work. Shuttle buses are running.",
-   "type": "Planned",
-   "severity": "Critical",
-   "updated": "2026-12-11T23:59:01.333Z",
-   "start": "2026-12-11T23:59:00Z",
-   "end": "2026-12-12T03:30:00Z"
   }
  ]
 }

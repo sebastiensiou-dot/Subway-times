@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T15:50:54+00:00",
+ "checked": "2026-12-12T07:56:58+00:00",
  "alerts": [
   {
    "route": "1",
@@ -54,15 +54,6 @@
    "updated": "2026-12-04T10:07:06.807Z",
    "start": "2026-12-02T10:13:26Z",
    "end": "0001-01-01T00:00:00Z"
-  },
-  {
-   "route": "1",
-   "text": "Line 1 Yonge-University: There will be no subway service between College and Osgoode stations, starting 11:59 p.m., on Friday, December 11, due to planned track work. Shuttle buses will operate.",
-   "type": "Planned",
-   "severity": "Critical",
-   "updated": "2026-12-06T10:24:21.297Z",
-   "start": "2026-12-06T10:24:21.297Z",
-   "end": "2026-12-11T23:59:00Z"
   },
   {
    "route": "1",
@@ -128,13 +119,13 @@
    "end": "0001-01-01T00:00:00Z"
   },
   {
-   "route": "5",
-   "text": "Line 5 Eglinton: No service between Kennedy and Ionview stations due to a security incident at Kennedy station. Thank you for your patience.",
+   "route": "1",
+   "text": "Line 1 Yonge-University: There is no subway service between College and Osgoode stations due to planned track work. Shuttle buses are running.",
    "type": "Planned",
    "severity": "Critical",
-   "updated": "2026-12-11T10:39:54.397Z",
-   "start": "2026-12-11T10:39:54.397Z",
-   "end": "0001-01-01T00:00:00Z"
+   "updated": "2026-12-11T23:59:01.333Z",
+   "start": "2026-12-11T23:59:00Z",
+   "end": "2026-12-12T03:30:00Z"
   }
  ]
 }

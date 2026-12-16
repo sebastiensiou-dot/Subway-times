@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T06:30:29+00:00",
+ "checked": "2026-12-16T17:31:30+00:00",
  "alerts": [
   {
    "route": "1",
@@ -153,15 +153,6 @@
    "updated": "2026-12-14T10:58:44.077Z",
    "start": "2026-12-14T10:58:44.077Z",
    "end": "0001-01-01T00:00:00Z"
-  },
-  {
-   "route": "1",
-   "text": "Line 1 Yonge-University: There is limited subway service between Pioneer Village and Sheppard West stations due to structural maintenance Thank you for your patience.",
-   "type": "Planned",
-   "severity": "Major",
-   "updated": "2026-12-15T23:00:00.887Z",
-   "start": "2026-12-15T23:00:00Z",
-   "end": "2026-12-16T03:30:00Z"
   }
  ]
 }

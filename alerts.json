@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T05:43:22+00:00",
+ "checked": "2026-12-20T11:12:52+00:00",
  "alerts": [
   {
    "route": "1",
@@ -126,24 +126,6 @@
    "updated": "2026-12-17T10:31:40.27Z",
    "start": "2026-12-14T10:58:44Z",
    "end": "0001-01-01T00:00:00Z"
-  },
-  {
-   "route": "1",
-   "text": "Line 1 Yonge-University: Regular service has resumed southbound at Pioneer Village station.",
-   "type": "Planned",
-   "severity": "Regular",
-   "updated": "2026-12-20T00:31:01.25Z",
-   "start": "2026-12-20T00:31:01.25Z",
-   "end": "2026-12-20T00:46:01.25Z"
-  },
-  {
-   "route": "1",
-   "text": "Line 1 Yonge-University: Regular service has resumed between Wilson and Sheppard West stations.",
-   "type": "Planned",
-   "severity": "Regular",
-   "updated": "2026-12-20T00:33:00.653Z",
-   "start": "2026-12-20T00:33:00.653Z",
-   "end": "2026-12-20T00:48:00.653Z"
   }
  ]
 }

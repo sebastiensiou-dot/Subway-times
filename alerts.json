@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T10:55:16+00:00",
+ "checked": "2026-12-25T17:27:07+00:00",
  "alerts": [
   {
    "route": "1",
@@ -135,6 +135,15 @@
    "updated": "2026-12-22T10:21:38.49Z",
    "start": "2026-12-22T10:21:38.49Z",
    "end": "0001-01-01T00:00:00Z"
+  },
+  {
+   "route": "5",
+   "text": "Line 5 Eglinton: Regular service has resumed eastbound at Forest Hill station.",
+   "type": "Planned",
+   "severity": "Regular",
+   "updated": "2026-12-25T12:15:50.823Z",
+   "start": "2026-12-25T12:15:50.823Z",
+   "end": "2026-12-25T12:30:50.823Z"
   }
  ]
 }
